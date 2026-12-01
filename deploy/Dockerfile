@@ -4,7 +4,7 @@
 # The base is pinned by digest because the tag is rebuilt in place. To update,
 # pull the tag, re-run the test suites (docs/TESTING.md) and replace the
 # digest here.
-FROM irssi:1.4.5@sha256:5da20d308820d2278b9bcbc031ccc0ef87d7e8e603869bf6bfab02090a2c8ec8 AS base
+FROM irssi:1.4.5@sha256:8f74a395cd3fac4009596a305445d69777430a5feb68109702d8487722bdd6e5 AS base
 
 USER root
 RUN apt-get update \
